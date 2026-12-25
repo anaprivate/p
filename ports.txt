@@ -1,6 +1,6 @@
-Updated: Thu Dec 24 12:44:01 EET 2026
+Updated: Fri Dec 25 05:17:52 EET 2026
 
 Public TCP Ports:
 Port: 20010
-Port: 23174
-Port: 18139
+Port: 19305
+Port: 24650
