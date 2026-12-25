@@ -1,6 +1,6 @@
-Updated: Fri Dec 25 05:35:24 EET 2026
+Updated: Fri Dec 25 05:47:16 EET 2026
 
 Public TCP Ports:
-Port: 28550
-Port: 24650
 Port: 20010
+Port: 15700
+Port: 19336
